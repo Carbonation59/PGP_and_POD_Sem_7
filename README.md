@@ -8,3 +8,5 @@
 
 **Обратная трассировка лучей (Ray Tracing) на GPU.**
 
+https://github.com/user-attachments/assets/a0f176a5-f5f4-4f6a-bfd9-23ee4060852b
+
